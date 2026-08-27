@@ -1,0 +1,10 @@
+.git
+.gitignore
+.venv
+venv
+__pycache__
+*.pyc
+.pytest_cache
+*.db
+.env
+AI_Resume_Analyzer_Interview_Guide.pdf
